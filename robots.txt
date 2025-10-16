@@ -1,4 +1,11 @@
+# robots.txt for https://kamalvandm110-bit.github.io/
+# نسخه دوم - sitemap در ریشه‌ی سایت قرار دارد
+
 User-agent: *
 Disallow:
 
-Sitemap: https://kamalvandm110-bit.github.io/mak-1404-07-20/sitemap.xml
+Sitemap: https://kamalvandm110-bit.github.io/sitemap.xml
+
+# توضیحات:
+# - این حالت برای زمانی است که فایل sitemap.xml در ریشه‌ی ریپو قرار دارد.
+# - معمولاً این نسخه پیشنهاد می‌شود چون ساده‌تر و پایدارتر است برای گوگل.
